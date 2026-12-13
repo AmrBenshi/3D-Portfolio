@@ -1,47 +1,66 @@
-# 3D Portfolio!
+# 3D Portfolio
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Technologies](#technologies)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contact](#contact)
+An interactive developer portfolio experiment combining React interfaces, Three.js scenes, and motion to present skills, experience, and projects.
 
-## Introduction
-Welcome to my 3D Portfolio!
+[Developer Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
 
-## Technologies
-This project is built using React , vite .
+## Features
 
-## Installation
-To get a local copy up and running, follow these simple steps:
+- Interactive 3D canvas scenes using React Three Fiber and Drei
+- Animated sections and project presentation
+- Experience timeline and technology showcase
+- Contact form integration with EmailJS
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/AmrBenshi/3D-Portfolio.git
-    ```
+## Tech Stack
 
-2. Navigate to the project directory:
-    ```bash
-    cd 3D-Portfolio
-    ```
+React 18 · Vite · Three.js · React Three Fiber · Drei · Framer Motion · Tailwind CSS · EmailJS
 
-3. Install dependencies:
-    ```bash
-    npm install
-    ```
+## Project Structure
 
-4. Start the development server:
-    ```bash
-    npm run dev
-    ```
+- `src/components/` — portfolio sections and navigation
+- `src/components/canvas/` — 3D scene components
+- `public/` — static assets
+- `src/` — application code and styling
 
-## Usage
-After installation, you can start using the project by :
-1. Open your browser and navigate to `http://localhost:5173/`.
+## Getting Started
 
+Install Node.js and npm using a version compatible with the project's dependencies.
 
-## Contact
-Amr S.Benshi - [amrsaeedbenshi@gmail.com](mailto:amrsaeedbenshi@gmail.com)
+```bash
+git clone https://github.com/AmrBenshi/3D-Portfolio.git
+cd 3D-Portfolio
+npm ci
+npm run dev
+```
 
-Project Link: [https://github.com/AmrBenshi/3D-Portfolio](https://github.com/AmrBenshi/3D-Portfolio)
+Open http://localhost:5173 (or the URL printed by the development server).
+
+### Contact form configuration
+
+To use the EmailJS integration, provide the following values in a local `.env` file:
+
+```dotenv
+VITE_APP_EMAILJS_SERVICE_ID=
+VITE_APP_EMAILJS_TEMPLATE_ID=
+VITE_APP_EMAILJS_PUBLIC_KEY=
+```
+
+Vite exposes `VITE_` variables to browser code. Never place private API keys in them.
+
+### Production build
+
+```bash
+npm run build
+```
+
+## Project Status and Limitations
+
+An earlier portfolio experiment; the current professional portfolio is linked below. 3D rendering performance may vary by device.
+
+The setup commands describe the repository's configured scripts; compatibility with current runtime versions and successful execution should be verified locally.
+
+## Author
+
+Maintained in the portfolio of **Amr Benshi** — Software Engineer / Full Stack Developer.
+
+[GitHub](https://github.com/AmrBenshi) · [Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
